@@ -1,127 +1,127 @@
 {
   "format_version": "1.0",
-  "generated_at": "2026-12-11T15:58:33+08:00",
+  "generated_at": "2026-12-11T23:34:24+08:00",
   "funds": {
     "支付宝": {
       "001438": {
         "fund_name": "易方达瑞享混合E",
-        "current_nav": 4.8783,
-        "nav_date": "2026-12-10",
+        "current_nav": 4.8639,
+        "nav_date": "2026-12-11",
         "data_source": "live",
         "holdings": {
           "total_shares": 18749.63,
           "total_invested": 142115.83,
-          "current_value": 91466.33,
-          "profit_loss": -50649.5,
-          "profit_loss_percent": -35.64,
+          "current_value": 91196.34,
+          "profit_loss": -50919.49,
+          "profit_loss_percent": -35.83,
           "realized_profit_loss": 0,
           "avg_cost_nav": 7.5797,
-          "daily_return": 1.29,
-          "daily_profit_loss": 1162.48
+          "daily_return": -0.3,
+          "daily_profit_loss": -269.99
         },
         "transactions_count": 6,
         "first_purchase_date": "2026-03-12",
-        "last_update": "2026-12-11T15:58:33+08:00"
-      },
-      "016665": {
-        "fund_name": "天弘全球高端制造混合(QDII)C",
-        "current_nav": 1.7584,
-        "nav_date": "2026-12-09",
-        "data_source": "live",
-        "holdings": {
-          "total_shares": 8673.34,
-          "total_invested": 20000.0,
-          "current_value": 15251.2,
-          "profit_loss": -4748.8,
-          "profit_loss_percent": -23.74,
-          "realized_profit_loss": 0,
-          "avg_cost_nav": 2.3059,
-          "daily_return": 0.27,
-          "daily_profit_loss": 41.63
-        },
-        "transactions_count": 2,
-        "first_purchase_date": "2026-03-12",
-        "last_update": "2026-12-11T15:58:33+08:00"
-      },
-      "002112": {
-        "fund_name": "德邦鑫星价值灵活配置混合C",
-        "current_nav": 2.7081,
-        "nav_date": "2026-12-10",
-        "data_source": "live",
-        "holdings": {
-          "total_shares": 14849.29,
-          "total_invested": 70000.0,
-          "current_value": 40213.37,
-          "profit_loss": -29786.63,
-          "profit_loss_percent": -42.55,
-          "realized_profit_loss": 0,
-          "avg_cost_nav": 4.714,
-          "daily_return": 1.83,
-          "daily_profit_loss": 723.16
-        },
-        "transactions_count": 3,
-        "first_purchase_date": "2026-04-15",
-        "last_update": "2026-12-11T15:58:33+08:00"
+        "last_update": "2026-12-11T23:34:24+08:00"
       },
       "270023": {
         "fund_name": "广发全球精选股票(QDII)人民币A",
-        "current_nav": 5.0408,
-        "nav_date": "2026-12-09",
+        "current_nav": 4.9396,
+        "nav_date": "2026-12-10",
         "data_source": "live",
         "holdings": {
           "total_shares": 11745.34,
           "total_invested": 47860.3,
-          "current_value": 59205.92,
-          "profit_loss": 11345.62,
-          "profit_loss_percent": 23.71,
+          "current_value": 58017.29,
+          "profit_loss": 10156.99,
+          "profit_loss_percent": 21.22,
           "realized_profit_loss": 26119.75,
           "avg_cost_nav": 4.0748,
-          "daily_return": 0.16,
-          "daily_profit_loss": 95.14
+          "daily_return": -2.01,
+          "daily_profit_loss": -1188.63
         },
         "transactions_count": 17,
         "first_purchase_date": "2024-03-06",
-        "last_update": "2026-12-11T15:58:33+08:00"
-      },
-      "017811": {
-        "fund_name": "东方人工智能主题混合C",
-        "current_nav": 2.748,
-        "nav_date": "2026-12-10",
-        "data_source": "live",
-        "holdings": {
-          "total_shares": 21112.71,
-          "total_invested": 60000.0,
-          "current_value": 58017.72,
-          "profit_loss": -1982.28,
-          "profit_loss_percent": -3.3,
-          "realized_profit_loss": 0,
-          "avg_cost_nav": 2.8419,
-          "daily_return": 1.62,
-          "daily_profit_loss": 922.63
-        },
-        "transactions_count": 2,
-        "first_purchase_date": "2026-05-20",
-        "last_update": "2026-12-11T15:58:33+08:00"
+        "last_update": "2026-12-11T23:34:24+08:00"
       },
       "018230": {
         "fund_name": "易方达全球优质企业混合(QDII)C",
-        "current_nav": 1.6602,
-        "nav_date": "2026-12-09",
+        "current_nav": 1.6405,
+        "nav_date": "2026-12-10",
         "data_source": "live",
         "holdings": {
           "total_shares": 40345.84,
           "total_invested": 78000.0,
-          "current_value": 66982.16,
-          "profit_loss": -11017.84,
-          "profit_loss_percent": -14.13,
+          "current_value": 66187.34,
+          "profit_loss": -11812.66,
+          "profit_loss_percent": -15.14,
           "realized_profit_loss": 0,
           "avg_cost_nav": 1.9333,
-          "daily_return": -0.63,
-          "daily_profit_loss": -427.67
+          "daily_return": -1.19,
+          "daily_profit_loss": -794.81
         },
         "transactions_count": 20,
         "first_purchase_date": "2026-03-12",
-        "last_update": "2026-12-11T15:58:33+08:00"
+        "last_update": "2026-12-11T23:34:24+08:00"
+      },
+      "002112": {
+        "fund_name": "德邦鑫星价值灵活配置混合C",
+        "current_nav": 2.6258,
+        "nav_date": "2026-12-11",
+        "data_source": "live",
+        "holdings": {
+          "total_shares": 14849.29,
+          "total_invested": 70000.0,
+          "current_value": 38991.27,
+          "profit_loss": -31008.73,
+          "profit_loss_percent": -44.3,
+          "realized_profit_loss": 0,
+          "avg_cost_nav": 4.714,
+          "daily_return": -3.04,
+          "daily_profit_loss": -1222.1
+        },
+        "transactions_count": 3,
+        "first_purchase_date": "2026-04-15",
+        "last_update": "2026-12-11T23:34:24+08:00"
+      },
+      "017811": {
+        "fund_name": "东方人工智能主题混合C",
+        "current_nav": 2.659,
+        "nav_date": "2026-12-11",
+        "data_source": "live",
+        "holdings": {
+          "total_shares": 21112.71,
+          "total_invested": 60000.0,
+          "current_value": 56138.69,
+          "profit_loss": -3861.31,
+          "profit_loss_percent": -6.44,
+          "realized_profit_loss": 0,
+          "avg_cost_nav": 2.8419,
+          "daily_return": -3.24,
+          "daily_profit_loss": -1879.03
+        },
+        "transactions_count": 2,
+        "first_purchase_date": "2026-05-20",
+        "last_update": "2026-12-11T23:34:24+08:00"
+      },
+      "016665": {
+        "fund_name": "天弘全球高端制造混合(QDII)C",
+        "current_nav": 1.7415,
+        "nav_date": "2026-12-10",
+        "data_source": "live",
+        "holdings": {
+          "total_shares": 8673.34,
+          "total_invested": 20000.0,
+          "current_value": 15104.62,
+          "profit_loss": -4895.38,
+          "profit_loss_percent": -24.48,
+          "realized_profit_loss": 0,
+          "avg_cost_nav": 2.3059,
+          "daily_return": -0.96,
+          "daily_profit_loss": -146.58
+        },
+        "transactions_count": 2,
+        "first_purchase_date": "2026-03-12",
+        "last_update": "2026-12-11T23:34:24+08:00"
       }
     },
     "理财通": {
@@ -143,119 +143,119 @@
         },
         "transactions_count": 29,
         "first_purchase_date": "2026-03-04",
-        "last_update": "2026-12-11T15:58:33+08:00"
+        "last_update": "2026-12-11T23:34:24+08:00"
       },
       "019018": {
         "fund_name": "易方达信息产业混合C",
-        "current_nav": 5.315,
-        "nav_date": "2026-12-10",
+        "current_nav": 5.217,
+        "nav_date": "2026-12-11",
         "data_source": "live",
         "holdings": {
           "total_shares": 176.69,
           "total_invested": 1155.3,
-          "current_value": 939.12,
-          "profit_loss": -216.18,
-          "profit_loss_percent": -18.71,
+          "current_value": 921.8,
+          "profit_loss": -233.5,
+          "profit_loss_percent": -20.21,
           "realized_profit_loss": 0,
           "avg_cost_nav": 6.5385,
-          "daily_return": 0.34,
-          "daily_profit_loss": 3.18
+          "daily_return": -1.84,
+          "daily_profit_loss": -17.32
         },
         "transactions_count": 3,
         "first_purchase_date": "2026-04-15",
-        "last_update": "2026-12-11T15:58:33+08:00"
+        "last_update": "2026-12-11T23:34:24+08:00"
       },
       "018147": {
         "fund_name": "建信新兴市场混合(QDII)C",
-        "current_nav": 1.708,
-        "nav_date": "2026-12-09",
+        "current_nav": 1.654,
+        "nav_date": "2026-12-10",
         "data_source": "live",
         "holdings": {
           "total_shares": 1028.6,
           "total_invested": 1770.0,
-          "current_value": 1756.85,
-          "profit_loss": -13.15,
-          "profit_loss_percent": -0.74,
+          "current_value": 1701.3,
+          "profit_loss": -68.7,
+          "profit_loss_percent": -3.88,
           "realized_profit_loss": 0,
           "avg_cost_nav": 1.7208,
-          "daily_return": 1.91,
-          "daily_profit_loss": 32.92
+          "daily_return": -3.16,
+          "daily_profit_loss": -55.54
         },
         "transactions_count": 29,
         "first_purchase_date": "2026-03-01",
-        "last_update": "2026-12-11T15:58:33+08:00"
+        "last_update": "2026-12-11T23:34:24+08:00"
       }
     },
     "招商银行": {
       "021277": {
         "fund_name": "广发全球精选股票(QDII)人民币C",
-        "current_nav": 4.9616,
-        "nav_date": "2026-12-09",
+        "current_nav": 4.8619,
+        "nav_date": "2026-12-10",
         "data_source": "live",
         "holdings": {
           "total_shares": 15977.23,
           "total_invested": 91197.05,
-          "current_value": 79272.64,
-          "profit_loss": -11924.41,
-          "profit_loss_percent": -13.08,
+          "current_value": 77679.71,
+          "profit_loss": -13517.34,
+          "profit_loss_percent": -14.82,
           "realized_profit_loss": 0,
           "avg_cost_nav": 5.7079,
-          "daily_return": 0.16,
-          "daily_profit_loss": 126.22
+          "daily_return": -2.01,
+          "daily_profit_loss": -1592.93
         },
         "transactions_count": 3,
         "first_purchase_date": "2026-04-17",
-        "last_update": "2026-12-11T15:58:33+08:00"
+        "last_update": "2026-12-11T23:34:24+08:00"
       },
       "000390": {
         "fund_name": "华商优势行业混合A",
-        "current_nav": 1.465,
-        "nav_date": "2026-12-10",
+        "current_nav": 1.435,
+        "nav_date": "2026-12-11",
         "data_source": "live",
         "holdings": {
           "total_shares": 18101.67,
           "total_invested": 49862.26,
-          "current_value": 26518.95,
-          "profit_loss": -23343.31,
-          "profit_loss_percent": -46.82,
+          "current_value": 25975.9,
+          "profit_loss": -23886.36,
+          "profit_loss_percent": -47.9,
           "realized_profit_loss": 0,
           "avg_cost_nav": 2.7546,
-          "daily_return": 1.67,
-          "daily_profit_loss": 434.44
+          "daily_return": -2.05,
+          "daily_profit_loss": -543.05
         },
         "transactions_count": 2,
         "first_purchase_date": "2026-04-16",
-        "last_update": "2026-12-11T15:58:33+08:00"
+        "last_update": "2026-12-11T23:34:24+08:00"
       },
       "020723": {
         "fund_name": "国寿安保数字经济股票发起式C",
-        "current_nav": 1.833,
-        "nav_date": "2026-12-10",
+        "current_nav": 1.7978,
+        "nav_date": "2026-12-11",
         "data_source": "live",
         "holdings": {
           "total_shares": 8078.85,
           "total_invested": 20000.0,
-          "current_value": 14808.53,
-          "profit_loss": -5191.47,
-          "profit_loss_percent": -25.96,
+          "current_value": 14524.16,
+          "profit_loss": -5475.84,
+          "profit_loss_percent": -27.38,
           "realized_profit_loss": 0,
           "avg_cost_nav": 2.4756,
-          "daily_return": 0.08,
-          "daily_profit_loss": 12.12
+          "daily_return": -1.92,
+          "daily_profit_loss": -284.38
         },
         "transactions_count": 1,
         "first_purchase_date": "2026-04-13",
-        "last_update": "2026-12-11T15:58:33+08:00"
+        "last_update": "2026-12-11T23:34:24+08:00"
       }
     }
   },
   "summary": {
-    "total_holdings_value": 455920.61,
+    "total_holdings_value": 447926.24,
     "total_invested": 583410.74,
-    "total_profit_loss": -127490.13,
-    "total_profit_loss_percent": -21.85,
-    "latest_trading_day_profit_loss": 3102.27,
-    "latest_trading_day_profit_loss_percent": 0.68,
+    "total_profit_loss": -135484.5,
+    "total_profit_loss_percent": -23.22,
+    "latest_trading_day_profit_loss": -8018.34,
+    "latest_trading_day_profit_loss_percent": -1.79,
     "funds_count": 12,
     "platforms": [
       "招商银行",
